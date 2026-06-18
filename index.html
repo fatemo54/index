@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Serene Sarovar Premiere Hotel - Hargeisa</title>
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+body{
+background:#f8f5ef;
+color:#333;
+line-height:1.6;
+}
+header{
+background:#d7c0a2;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+nav a{
+text-decoration:none;
+margin-left:20px;
+color:white;
+font-weight:600;
+}
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)),
+url('hotel-main.jpg');
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+padding:20px;
+}
+.hero-content h1{
+font-size:60px;
+margin-bottom:15px;
+}
+.hero-content p{
+font-size:20px;
+margin-bottom:25px;
+}
+.hero-btn{
+background:#d7c0a2;
+padding:15px 35px;
+text-decoration:none;
+color:white;
+border-radius:6px;
+font-weight:bold;
+}
+section{
+padding:70px 10%;
+}
+.section-title{
+text-align:center;
+margin-bottom:40px;
+color:#8b6f47;
+font-size:35px;
+}
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+font-size:18px;
+}
+.booking{
+background:white;
+border-radius:12px;
+padding:40px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+.booking-form{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+.booking-form input,
+.booking-form select{
+padding:14px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:16px;
+}
+.book-btn{
+background:#8b6f47;
+color:white;
+border:none;
+padding:15px;
+border-radius:8px;
+font-size:16px;
+cursor:pointer;
+font-weight:bold;
+}
+.book-btn:hover{
+background:#715839;
+}
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+.service{
+background:white;
+padding:30px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+.service h3{
+color:#8b6f47;
+margin-bottom:10px;
+}
+.rooms{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+.room{
+background:white;
+border-radius:10px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+.room img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+.room-content{
+padding:20px;
+}
+.room-content h3{
+color:#8b6f47;
+margin-bottom:10px;
+}
+.price{
+font-size:22px;
+font-weight:bold;
+margin-top:10px;
+color:#8b6f47;
+}
+.contact{
+background:#d7c0a2;
+color:white;
+text-align:center;
+padding:60px 20px;
+}
+.contact h2{
+margin-bottom:20px;
+}
+.contact p{
+margin:10px 0;
+font-size:18px;
+}
+footer{
+background:#8b6f47;
+color:white;
+text-align:center;
+padding:15px;
+}
+@media(max-width:768px){
+.hero-content h1{
+font-size:38px;
+}
+header{
+flex-direction:column;
+}
+nav{
+margin-top:15px;
+}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">
+SERENE SAROVAR PREMIERE
+</div>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#booking">Booking</a>
+<a href="#services">Services</a>
+<a href="#rooms">Rooms</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<section class="hero">
+<div class="hero-content">
+<h1>Welcome To Serene Sarovar Premiere</h1>
+<p>
+Luxury Hotel in Hargeisa, Somaliland
+</p>
+<a href="#booking" class="hero-btn">
+Book Your Stay
+</a>
+</div>
+</section>
+<section id="about">
+<h2 class="section-title">
+About Our Hotel
+</h2>
+<div class="about">
+<p>
+Serene Sarovar Premiere Hotel is one of the finest luxury hotels in Hargeisa, Somaliland. The hotel combines modern comfort, elegant accommodation and world-class hospitality for business and leisure travelers.
+</p>
+<br>
+<p>
+Guests enjoy premium facilities including swimming pool, gym, conference halls, restaurants, meeting rooms, parking and high-speed WiFi.
+</p>
+</div>
+</section>
+<section id="booking">
+<h2 class="section-title">
+Book Your Stay
+</h2>
+<div class="booking">
+<form class="booking-form">
+<input type="date" required>
+<select required>
+<option>Select Guests</option>
+<option>1 Guest</option>
+<option>2 Guests</option>
+<option>3 Guests</option>
+<option>4 Guests</option>
+<option>5+ Guests</option>
+</select>
+<select required>
+<option>Select Room Type</option>
+<option>Single Room</option>
+<option>Double Room</option>
+<option>Deluxe Room</option>
+<option>Suite Room</option>
+</select>
+<button class="book-btn">
+Book Now
+</button>
+</form>
+</div>
+</section>
+<section id="services">
+<h2 class="section-title">
+Our Services
+</h2>
+<div class="services">
+<div class="service">
+<h3>📶 Free WiFi</h3>
+<p>Fast internet access throughout the hotel.</p>
+</div>
+<div class="service">
+<h3>🏊 Swimming Pool</h3>
+<p>Relax and enjoy our outdoor pool.</p>
+</div>
+<div class="service">
+<h3>🚗 Parking</h3>
+<p>Secure parking for all guests.</p>
+</div>
+<div class="service">
+<h3>🏋 Gym</h3>
+<p>Modern fitness centre and equipment.</p>
+</div>
+<div class="service">
+<h3>🏢 Conference Hall</h3>
+<p>Professional meetings and events.</p>
+</div>
+<div class="service">
+<h3>🍽 Restaurant</h3>
+<p>International and local cuisine.</p>
+</div>
+</section>
+<section id="rooms">
+<h2 class="section-title">
+Room Types
+</h2>
+<div class="rooms">
+<div class="room">
+<img src="c:\Users\MAQBUUL\OneDrive\Pictures\images (2).jpg" alt="">
+<div class="room-content">
+<h3>Single Room</h3>
+<p>Comfortable room for solo travellers with WiFi, TV and private bathroom.</p>
+<div class="price">$45 / Night</div>
+</div>
+</div>
+<div class="room">
+<img src="c:\Users\MAQBUUL\OneDrive\Pictures\images (3).jpg" alt="">
+<div class="room-content">
+<h3>Double Room</h3>
+<p>Spacious room suitable for couples and business travellers.</p>
+<div class="price">$80 / Night</div>
+</div>
+</div>
+<div class="room">
+<img src="c:\Users\MAQBUUL\OneDrive\Pictures\images (4).jpg" alt="">
+<div class="room-content">
+<h3>Deluxe Room</h3>
+<p>Elegant accommodation with upgraded facilities and comfort.</p>
+<div class="price">$100 / Night</div>
+</div>
+
+<div class="room">
+<img src="c:\Users\MAQBUUL\OneDrive\Pictures\images (5).jpg" alt="">
+<div class="room-content">
+<h3>Suite Room</h3>
+<p>Luxury suite featuring living area and premium services.</p>
+<div class="price">$150 / Night</div>
+</div>
+</section>
+<section class="contact" id="contact">
+<h2>Contact Us</h2>
+<p>📍 Location: Hargeisa, Somaliland</p>
+<p>📱 Mobile: 0633057972</p>
+<p>☎ Telephone: 3545</p>
+<p>✉ reservations@serenesarovar.com</p>
+</section>
+<footer>
+© 2026 Serene Sarovar Premiere Hotel | Hargeisa Somaliland
+</footer>
+</body>
+</html>
